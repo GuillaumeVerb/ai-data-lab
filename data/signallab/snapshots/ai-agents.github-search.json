@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "ai-agents",
-      "observed_at": "2026-11-02T14:24:20.102724+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:llm-agents",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 8360,
-        "stars_sum": 297252,
-        "stars_max": 49763,
-        "stars_median": 3807.0,
-        "forks_sum": 36081,
-        "created_last_7d": 0,
-        "created_last_30d": 0,
-        "pushed_last_7d": 18
-      },
-      "sample_urls": [
-        "https://github.com/HKUDS/nanobot",
-        "https://github.com/chatanywhere/GPT_API_free",
-        "https://github.com/feder-cr/invisible_dots",
-        "https://github.com/OthmanAdi/planning-with-files",
-        "https://github.com/Fosowl/agenticSeek",
-        "https://github.com/aiming-lab/AutoResearchClaw",
-        "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
-        "https://github.com/tigerless-labs/autoharness"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "ai-agents",
       "observed_at": "2026-11-03T13:22:55.255473+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -870,6 +841,35 @@
         "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
         "https://github.com/tigerless-labs/autoharness",
         "https://github.com/WenyuChiou/awesome-agentic-ai-zh"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "ai-agents",
+      "observed_at": "2026-12-03T05:59:54.888878+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:llm-agents",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 10442,
+        "stars_sum": 300244,
+        "stars_max": 50517,
+        "stars_median": 4167.5,
+        "forks_sum": 35031,
+        "created_last_7d": 0,
+        "created_last_30d": 0,
+        "pushed_last_7d": 15
+      },
+      "sample_urls": [
+        "https://github.com/HKUDS/nanobot",
+        "https://github.com/chatanywhere/GPT_API_free",
+        "https://github.com/OthmanAdi/planning-with-files",
+        "https://github.com/Fosowl/agenticSeek",
+        "https://github.com/microsoft/SkillOpt",
+        "https://github.com/aiming-lab/AutoResearchClaw",
+        "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
+        "https://github.com/tigerless-labs/autoharness"
       ],
       "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
     }

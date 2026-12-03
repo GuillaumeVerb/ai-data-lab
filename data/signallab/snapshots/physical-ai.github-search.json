@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "physical-ai",
-      "observed_at": "2026-11-02T14:24:25.340712+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:physical-ai",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 736,
-        "stars_sum": 56926,
-        "stars_max": 29782,
-        "stars_median": 472.5,
-        "forks_sum": 7625,
-        "created_last_7d": 0,
-        "created_last_30d": 0,
-        "pushed_last_7d": 15
-      },
-      "sample_urls": [
-        "https://github.com/harvard-edge/cs249r_book",
-        "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
-        "https://github.com/NVIDIA/skills",
-        "https://github.com/NVlabs/alpamayo",
-        "https://github.com/copper-project/copper-rs",
-        "https://github.com/Edgenesis/shifu",
-        "https://github.com/PetoiCamp/OpenCat-Old",
-        "https://github.com/NVlabs/alpasim"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "physical-ai",
       "observed_at": "2026-11-03T13:23:00.391707+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -860,6 +831,35 @@
         "created_last_7d": 0,
         "created_last_30d": 0,
         "pushed_last_7d": 14
+      },
+      "sample_urls": [
+        "https://github.com/harvard-edge/cs249r_book",
+        "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
+        "https://github.com/NVIDIA/skills",
+        "https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm",
+        "https://github.com/NVlabs/alpamayo",
+        "https://github.com/copper-project/copper-rs",
+        "https://github.com/Edgenesis/shifu",
+        "https://github.com/PetoiCamp/OpenCat-Old"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "physical-ai",
+      "observed_at": "2026-12-03T06:00:01.007456+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:physical-ai",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 892,
+        "stars_sum": 61786,
+        "stars_max": 30377,
+        "stars_median": 533.5,
+        "forks_sum": 8333,
+        "created_last_7d": 0,
+        "created_last_30d": 0,
+        "pushed_last_7d": 16
       },
       "sample_urls": [
         "https://github.com/harvard-edge/cs249r_book",
