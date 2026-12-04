@@ -5,31 +5,6 @@
   "observations": [
     {
       "topic_id": "physical-ai",
-      "observed_at": "2026-11-01T12:26:56.905431+00:00",
-      "source_id": "arxiv",
-      "pipeline_version": "signallab.arxiv.v1",
-      "query": "all:\"physical AI\" OR all:\"physical intelligence\"",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 305,
-        "published_last_7d": 6,
-        "published_last_30d": 30,
-        "unique_authors": 251
-      },
-      "sample_urls": [
-        "https://arxiv.org/abs/2610.40495v1",
-        "https://arxiv.org/abs/2610.39167v1",
-        "https://arxiv.org/abs/2610.39072v1",
-        "https://arxiv.org/abs/2610.38266v1",
-        "https://arxiv.org/abs/2610.36852v1",
-        "https://arxiv.org/abs/2610.34837v1",
-        "https://arxiv.org/abs/2610.33862v1",
-        "https://arxiv.org/abs/2610.33351v1"
-      ],
-      "assumptions": "Sample = up to 30 most recently submitted arXiv hits for the query. published_last_7d saturates at 30. total_count is arXiv's match estimate. Not a trend score."
-    },
-    {
-      "topic_id": "physical-ai",
       "observed_at": "2026-11-02T14:24:38.484996+00:00",
       "source_id": "arxiv",
       "pipeline_version": "signallab.arxiv.v1",
@@ -750,6 +725,31 @@
         "https://arxiv.org/abs/2612.00636v1",
         "https://arxiv.org/abs/2611.40518v1",
         "https://arxiv.org/abs/2611.39809v2"
+      ],
+      "assumptions": "Sample = up to 30 most recently submitted arXiv hits for the query. published_last_7d saturates at 30. total_count is arXiv's match estimate. Not a trend score."
+    },
+    {
+      "topic_id": "physical-ai",
+      "observed_at": "2026-12-04T06:41:09.337265+00:00",
+      "source_id": "arxiv",
+      "pipeline_version": "signallab.arxiv.v1",
+      "query": "all:\"physical AI\" OR all:\"physical intelligence\"",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 368,
+        "published_last_7d": 12,
+        "published_last_30d": 30,
+        "unique_authors": 367
+      },
+      "sample_urls": [
+        "https://arxiv.org/abs/2612.05986v1",
+        "https://arxiv.org/abs/2612.04362v1",
+        "https://arxiv.org/abs/2612.04328v1",
+        "https://arxiv.org/abs/2612.03325v1",
+        "https://arxiv.org/abs/2612.02742v1",
+        "https://arxiv.org/abs/2612.02243v1",
+        "https://arxiv.org/abs/2612.00636v1",
+        "https://arxiv.org/abs/2611.40518v1"
       ],
       "assumptions": "Sample = up to 30 most recently submitted arXiv hits for the query. published_last_7d saturates at 30. total_count is arXiv's match estimate. Not a trend score."
     }
