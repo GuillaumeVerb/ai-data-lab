@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "ai-evaluation",
-      "observed_at": "2026-11-05T13:47:46.099301+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:llm-evaluation",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 9406,
-        "stars_sum": 281049,
-        "stars_max": 43612,
-        "stars_median": 4951.0,
-        "forks_sum": 31719,
-        "created_last_7d": 0,
-        "created_last_30d": 1,
-        "pushed_last_7d": 21
-      },
-      "sample_urls": [
-        "https://github.com/ifixai-ai/iFixAi",
-        "https://github.com/langfuse/langfuse",
-        "https://github.com/mlflow/mlflow",
-        "https://github.com/promptfoo/promptfoo",
-        "https://github.com/comet-ml/opik",
-        "https://github.com/confident-ai/deepeval",
-        "https://github.com/Arize-ai/phoenix",
-        "https://github.com/NVIDIA/garak"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "ai-evaluation",
       "observed_at": "2026-11-06T13:32:04.711246+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -860,6 +831,35 @@
         "created_last_7d": 0,
         "created_last_30d": 0,
         "pushed_last_7d": 22
+      },
+      "sample_urls": [
+        "https://github.com/ifixai-ai/iFixAi",
+        "https://github.com/langfuse/langfuse",
+        "https://github.com/mlflow/mlflow",
+        "https://github.com/promptfoo/promptfoo",
+        "https://github.com/comet-ml/opik",
+        "https://github.com/confident-ai/deepeval",
+        "https://github.com/Arize-ai/phoenix",
+        "https://github.com/NVIDIA/garak"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "ai-evaluation",
+      "observed_at": "2026-12-06T14:58:10.706959+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:llm-evaluation",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 12892,
+        "stars_sum": 299875,
+        "stars_max": 47555,
+        "stars_median": 5727.5,
+        "forks_sum": 34957,
+        "created_last_7d": 0,
+        "created_last_30d": 0,
+        "pushed_last_7d": 23
       },
       "sample_urls": [
         "https://github.com/ifixai-ai/iFixAi",
