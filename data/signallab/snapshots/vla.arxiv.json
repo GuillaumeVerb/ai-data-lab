@@ -5,31 +5,6 @@
   "observations": [
     {
       "topic_id": "vla",
-      "observed_at": "2026-11-04T13:34:51.933302+00:00",
-      "source_id": "arxiv",
-      "pipeline_version": "signallab.arxiv.v1",
-      "query": "all:\"vision-language-action\" OR all:\"vision language action\"",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 2509,
-        "published_last_7d": 30,
-        "published_last_30d": 30,
-        "unique_authors": 204
-      },
-      "sample_urls": [
-        "https://arxiv.org/abs/2611.05372v1",
-        "https://arxiv.org/abs/2611.05249v1",
-        "https://arxiv.org/abs/2611.05155v1",
-        "https://arxiv.org/abs/2611.05093v1",
-        "https://arxiv.org/abs/2611.05080v1",
-        "https://arxiv.org/abs/2611.04972v1",
-        "https://arxiv.org/abs/2611.04873v1",
-        "https://arxiv.org/abs/2611.04522v1"
-      ],
-      "assumptions": "Sample = up to 30 most recently submitted arXiv hits for the query. published_last_7d saturates at 30. total_count is arXiv's match estimate. Not a trend score."
-    },
-    {
-      "topic_id": "vla",
       "observed_at": "2026-11-05T13:48:05.960751+00:00",
       "source_id": "arxiv",
       "pipeline_version": "signallab.arxiv.v1",
@@ -750,6 +725,31 @@
         "https://arxiv.org/abs/2612.06043v1",
         "https://arxiv.org/abs/2612.06007v1",
         "https://arxiv.org/abs/2612.05971v1"
+      ],
+      "assumptions": "Sample = up to 30 most recently submitted arXiv hits for the query. published_last_7d saturates at 30. total_count is arXiv's match estimate. Not a trend score."
+    },
+    {
+      "topic_id": "vla",
+      "observed_at": "2026-12-07T18:01:57.130259+00:00",
+      "source_id": "arxiv",
+      "pipeline_version": "signallab.arxiv.v1",
+      "query": "all:\"vision-language-action\" OR all:\"vision language action\"",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 2941,
+        "published_last_7d": 30,
+        "published_last_30d": 30,
+        "unique_authors": 254
+      },
+      "sample_urls": [
+        "https://arxiv.org/abs/2612.07941v1",
+        "https://arxiv.org/abs/2612.07906v1",
+        "https://arxiv.org/abs/2612.07734v1",
+        "https://arxiv.org/abs/2612.07450v1",
+        "https://arxiv.org/abs/2612.07033v1",
+        "https://arxiv.org/abs/2612.07000v1",
+        "https://arxiv.org/abs/2612.06941v1",
+        "https://arxiv.org/abs/2612.06901v1"
       ],
       "assumptions": "Sample = up to 30 most recently submitted arXiv hits for the query. published_last_7d saturates at 30. total_count is arXiv's match estimate. Not a trend score."
     }
