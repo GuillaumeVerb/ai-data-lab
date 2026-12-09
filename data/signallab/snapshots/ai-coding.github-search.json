@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "ai-coding",
-      "observed_at": "2026-11-08T12:32:51.632214+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:coding-agent",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 8159,
-        "stars_sum": 484205,
-        "stars_max": 68835,
-        "stars_median": 6881.0,
-        "forks_sum": 53196,
-        "created_last_7d": 0,
-        "created_last_30d": 2,
-        "pushed_last_7d": 21
-      },
-      "sample_urls": [
-        "https://github.com/openinterpreter/openinterpreter",
-        "https://github.com/hesreallyhim/awesome-claude-code",
-        "https://github.com/bojieli/ai-agent-book",
-        "https://github.com/codewhale-hq/Codewhale",
-        "https://github.com/esengine/DeepSeek-Reasonix",
-        "https://github.com/QwenLM/qwen-code",
-        "https://github.com/OthmanAdi/planning-with-files",
-        "https://github.com/1jehuang/jcode"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "ai-coding",
       "observed_at": "2026-11-09T14:50:13.954583+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -867,6 +838,35 @@
         "https://github.com/hesreallyhim/awesome-claude-code",
         "https://github.com/codewhale-hq/Codewhale",
         "https://github.com/ccch1mneyyy/dsh-Go",
+        "https://github.com/esengine/DeepSeek-Reasonix",
+        "https://github.com/QwenLM/qwen-code",
+        "https://github.com/OthmanAdi/planning-with-files"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "ai-coding",
+      "observed_at": "2026-12-09T19:47:28.182426+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:coding-agent",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 10006,
+        "stars_sum": 569162,
+        "stars_max": 69050,
+        "stars_median": 8505.0,
+        "forks_sum": 60588,
+        "created_last_7d": 0,
+        "created_last_30d": 2,
+        "pushed_last_7d": 22
+      },
+      "sample_urls": [
+        "https://github.com/openinterpreter/openinterpreter",
+        "https://github.com/bojieli/ai-agent-book",
+        "https://github.com/hesreallyhim/awesome-claude-code",
+        "https://github.com/ccch1mneyyy/dsh-Go",
+        "https://github.com/codewhale-hq/Codewhale",
         "https://github.com/esengine/DeepSeek-Reasonix",
         "https://github.com/QwenLM/qwen-code",
         "https://github.com/OthmanAdi/planning-with-files"
