@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "vla",
-      "observed_at": "2026-11-09T14:50:11.200223+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:vla",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 622,
-        "stars_sum": 29913,
-        "stars_max": 3233,
-        "stars_median": 744.0,
-        "forks_sum": 4790,
-        "created_last_7d": 0,
-        "created_last_30d": 0,
-        "pushed_last_7d": 9
-      },
-      "sample_urls": [
-        "https://github.com/dexmal/dexbotic",
-        "https://github.com/ace-trump-tech/MindPaw",
-        "https://github.com/dexmal/opendm",
-        "https://github.com/NVlabs/alpamayo",
-        "https://github.com/PRIME-RL/SimpleVLA-RL",
-        "https://github.com/Robbyant/lingbot-vla",
-        "https://github.com/InternRobotics/InternNav",
-        "https://github.com/OpenDriveLab/UniVLA"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "vla",
       "observed_at": "2026-11-10T14:02:35.348664+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -857,6 +828,35 @@
         "stars_max": 3234,
         "stars_median": 768.0,
         "forks_sum": 4804,
+        "created_last_7d": 0,
+        "created_last_30d": 0,
+        "pushed_last_7d": 9
+      },
+      "sample_urls": [
+        "https://github.com/dexmal/dexbotic",
+        "https://github.com/ace-trump-tech/MindPaw",
+        "https://github.com/dexmal/opendm",
+        "https://github.com/NVlabs/alpamayo",
+        "https://github.com/PRIME-RL/SimpleVLA-RL",
+        "https://github.com/Robbyant/lingbot-vla",
+        "https://github.com/Sage-PhysicalAI/InternNav",
+        "https://github.com/OpenDriveLab/UniVLA"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "vla",
+      "observed_at": "2026-12-10T21:43:29.012526+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:vla",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 744,
+        "stars_sum": 31124,
+        "stars_max": 3235,
+        "stars_median": 770.0,
+        "forks_sum": 4807,
         "created_last_7d": 0,
         "created_last_30d": 0,
         "pushed_last_7d": 9
