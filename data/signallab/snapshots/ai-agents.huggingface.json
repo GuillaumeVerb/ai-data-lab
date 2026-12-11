@@ -5,38 +5,6 @@
   "observations": [
     {
       "topic_id": "ai-agents",
-      "observed_at": "2026-11-10T14:04:27.687256+00:00",
-      "source_id": "huggingface",
-      "pipeline_version": "signallab.huggingface.v1",
-      "query": "tag:agents",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 1435,
-        "downloads_sum": 1989287,
-        "downloads_max": 752708,
-        "downloads_median": 4276.0,
-        "likes_sum": 1400,
-        "likes_max": 707,
-        "likes_median": 3.5,
-        "created_last_7d": 1,
-        "created_last_30d": 13,
-        "updated_last_7d": 7,
-        "unique_authors": 17
-      },
-      "sample_urls": [
-        "https://huggingface.co/mradermacher/B1-9B-GGUF",
-        "https://huggingface.co/ConwayResearch/Underdog-Saluki-27B-1.0",
-        "https://huggingface.co/Kujira/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
-        "https://huggingface.co/Kujira/Underdog-Saluki-27B-1.0-MTP-GGUF",
-        "https://huggingface.co/mohammadjafari-dev/local-ai-toolkit",
-        "https://huggingface.co/CaryPalmer/Ternary-Bonsai-2-27B-262k-GGUF",
-        "https://huggingface.co/openjev/openjev",
-        "https://huggingface.co/labqoat/qev-0.8b-GGUF"
-      ],
-      "assumptions": "Sample = up to 30 Hugging Face models with this Hub tag, sorted by downloads. total_count is Hub's full-text estimate for the same string, not a tag census. downloads_max vs downloads_median shows a popular (often GGUF) re-upload. Not a trend score."
-    },
-    {
-      "topic_id": "ai-agents",
       "observed_at": "2026-11-11T13:20:54.814398+00:00",
       "source_id": "huggingface",
       "pipeline_version": "signallab.huggingface.v1",
@@ -957,6 +925,38 @@
         "https://huggingface.co/mradermacher/B1-9B-GGUF",
         "https://huggingface.co/LoyalAI/Underdog-Saluki-27B-1.0",
         "https://huggingface.co/Kujira/Underdog-Saluki-27B-1.0-MTP-GGUF",
+        "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
+        "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted-GGUF",
+        "https://huggingface.co/mradermacher/Ling-3.0-flash-Fin-GGUF"
+      ],
+      "assumptions": "Sample = up to 30 Hugging Face models with this Hub tag, sorted by downloads. total_count is Hub's full-text estimate for the same string, not a tag census. downloads_max vs downloads_median shows a popular (often GGUF) re-upload. Not a trend score."
+    },
+    {
+      "topic_id": "ai-agents",
+      "observed_at": "2026-12-11T22:43:46.248994+00:00",
+      "source_id": "huggingface",
+      "pipeline_version": "signallab.huggingface.v1",
+      "query": "tag:agents",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 1478,
+        "downloads_sum": 3770551,
+        "downloads_max": 1106386,
+        "downloads_median": 16420.0,
+        "likes_sum": 2440,
+        "likes_max": 877,
+        "likes_median": 11.0,
+        "created_last_7d": 1,
+        "created_last_30d": 18,
+        "updated_last_7d": 4,
+        "unique_authors": 16
+      },
+      "sample_urls": [
+        "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF",
+        "https://huggingface.co/Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+        "https://huggingface.co/mradermacher/B1-9B-GGUF",
+        "https://huggingface.co/LoyalAI/Underdog-Saluki-27B-1.0",
+        "https://huggingface.co/Kujirachan/Underdog-Saluki-27B-1.0-MTP-GGUF",
         "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
         "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted-GGUF",
         "https://huggingface.co/mradermacher/Ling-3.0-flash-Fin-GGUF"
