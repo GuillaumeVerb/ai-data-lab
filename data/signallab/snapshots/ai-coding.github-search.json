@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "ai-coding",
-      "observed_at": "2026-11-11T13:20:32.772054+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:coding-agent",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 8321,
-        "stars_sum": 491053,
-        "stars_max": 68859,
-        "stars_median": 6973.0,
-        "forks_sum": 53877,
-        "created_last_7d": 0,
-        "created_last_30d": 2,
-        "pushed_last_7d": 22
-      },
-      "sample_urls": [
-        "https://github.com/openinterpreter/openinterpreter",
-        "https://github.com/hesreallyhim/awesome-claude-code",
-        "https://github.com/bojieli/ai-agent-book",
-        "https://github.com/codewhale-hq/Codewhale",
-        "https://github.com/esengine/DeepSeek-Reasonix",
-        "https://github.com/QwenLM/qwen-code",
-        "https://github.com/OthmanAdi/planning-with-files",
-        "https://github.com/1jehuang/jcode"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "ai-coding",
       "observed_at": "2026-11-12T14:24:23.604175+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -857,6 +828,35 @@
         "stars_max": 69057,
         "stars_median": 8704.0,
         "forks_sum": 61126,
+        "created_last_7d": 0,
+        "created_last_30d": 2,
+        "pushed_last_7d": 23
+      },
+      "sample_urls": [
+        "https://github.com/openinterpreter/openinterpreter",
+        "https://github.com/bojieli/ai-agent-book",
+        "https://github.com/hesreallyhim/awesome-claude-code",
+        "https://github.com/ccch1mneyyy/dsh-Go",
+        "https://github.com/codewhale-hq/Codewhale",
+        "https://github.com/esengine/DeepSeek-Reasonix",
+        "https://github.com/QwenLM/qwen-code",
+        "https://github.com/OthmanAdi/planning-with-files"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "ai-coding",
+      "observed_at": "2026-12-12T21:23:08.459275+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:coding-agent",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 10253,
+        "stars_sum": 583233,
+        "stars_max": 69063,
+        "stars_median": 8748.0,
+        "forks_sum": 61308,
         "created_last_7d": 0,
         "created_last_30d": 2,
         "pushed_last_7d": 23
