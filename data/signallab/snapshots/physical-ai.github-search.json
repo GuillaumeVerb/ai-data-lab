@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "physical-ai",
-      "observed_at": "2026-11-14T12:47:49.084911+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:physical-ai",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 792,
-        "stars_sum": 60977,
-        "stars_max": 30199,
-        "stars_median": 522.5,
-        "forks_sum": 8143,
-        "created_last_7d": 0,
-        "created_last_30d": 0,
-        "pushed_last_7d": 19
-      },
-      "sample_urls": [
-        "https://github.com/harvard-edge/cs249r_book",
-        "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
-        "https://github.com/NVIDIA/skills",
-        "https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm",
-        "https://github.com/NVlabs/alpamayo",
-        "https://github.com/copper-project/copper-rs",
-        "https://github.com/Edgenesis/shifu",
-        "https://github.com/PetoiCamp/OpenCat-Old"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "physical-ai",
       "observed_at": "2026-11-15T13:15:11.301571+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -857,6 +828,35 @@
         "stars_max": 30479,
         "stars_median": 625.0,
         "forks_sum": 10096,
+        "created_last_7d": 0,
+        "created_last_30d": 1,
+        "pushed_last_7d": 17
+      },
+      "sample_urls": [
+        "https://github.com/harvard-edge/cs249r_book",
+        "https://github.com/rerun-io/rerun",
+        "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
+        "https://github.com/dimensionalOS/dimos",
+        "https://github.com/NVIDIA/skills",
+        "https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm",
+        "https://github.com/NVlabs/alpamayo",
+        "https://github.com/copper-project/copper-rs"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "physical-ai",
+      "observed_at": "2026-12-16T01:47:20.929122+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:physical-ai",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 978,
+        "stars_sum": 78733,
+        "stars_max": 30491,
+        "stars_median": 626.0,
+        "forks_sum": 10097,
         "created_last_7d": 0,
         "created_last_30d": 1,
         "pushed_last_7d": 17
