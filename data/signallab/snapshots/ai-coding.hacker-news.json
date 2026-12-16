@@ -846,13 +846,13 @@
     },
     {
       "topic_id": "ai-coding",
-      "observed_at": "2026-12-16T01:47:45.768178+00:00",
+      "observed_at": "2026-12-16T16:33:26.962177+00:00",
       "source_id": "hacker-news",
       "pipeline_version": "signallab.hn.v1",
       "query": "coding assistants",
       "metrics": {
         "sample_size": 30,
-        "total_count": 909,
+        "total_count": 1036,
         "points_sum": 2729,
         "points_max": 451,
         "points_median": 54.0,

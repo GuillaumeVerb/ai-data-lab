@@ -846,13 +846,13 @@
     },
     {
       "topic_id": "ai-agents",
-      "observed_at": "2026-12-16T01:47:41.149453+00:00",
+      "observed_at": "2026-12-16T16:33:22.586618+00:00",
       "source_id": "hacker-news",
       "pipeline_version": "signallab.hn.v1",
       "query": "LLM agents",
       "metrics": {
         "sample_size": 30,
-        "total_count": 4290,
+        "total_count": 4286,
         "points_sum": 6120,
         "points_max": 1038,
         "points_median": 125.0,

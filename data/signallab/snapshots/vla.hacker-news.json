@@ -846,7 +846,7 @@
     },
     {
       "topic_id": "vla",
-      "observed_at": "2026-12-16T01:47:44.496623+00:00",
+      "observed_at": "2026-12-16T16:33:25.849296+00:00",
       "source_id": "hacker-news",
       "pipeline_version": "signallab.hn.v1",
       "query": "vision-language-action",

@@ -15255,7 +15255,7 @@
       }
     },
     {
-      "computed_at": "2026-12-16T01:47:49.623274+00:00",
+      "computed_at": "2026-12-16T16:33:30.622461+00:00",
       "day": "2026-12-16",
       "pipeline_version": "signallab.embed.v1",
       "method": "TF-IDF on titles and descriptions from the latest in-memory collect samples (up to 30 documents per source). Cosine is lexical overlap between topic bags. Clusters group sample documents that share terms. Not a neural embedding. Not a trend score.",
@@ -15265,19 +15265,15 @@
           "document_count": 120,
           "terms": [
             {
-              "term": "modes",
-              "weight": 0.0021
+              "term": "tasks",
+              "weight": 0.0024
             },
             {
-              "term": "claude",
-              "weight": 0.0021
+              "term": "reasoning",
+              "weight": 0.0022
             },
             {
               "term": "construct",
-              "weight": 0.0021
-            },
-            {
-              "term": "qwen4",
               "weight": 0.002
             },
             {
@@ -15285,60 +15281,64 @@
               "weight": 0.002
             },
             {
-              "term": "reasoning",
+              "term": "only",
+              "weight": 0.002
+            },
+            {
+              "term": "execution",
               "weight": 0.0019
             },
             {
-              "term": "tasks",
+              "term": "claude",
+              "weight": 0.0019
+            },
+            {
+              "term": "conversational",
               "weight": 0.0018
             },
             {
-              "term": "constructs",
-              "weight": 0.0017
+              "term": "task",
+              "weight": 0.0016
             },
             {
               "term": "image-text-to-text",
-              "weight": 0.0017
-            },
-            {
-              "term": "harness-adapter",
               "weight": 0.0016
             },
             {
-              "term": "only",
+              "term": "qwen4",
               "weight": 0.0016
             },
             {
-              "term": "training",
+              "term": "constructs",
               "weight": 0.0016
             }
           ],
           "shared": [
-            "modes",
-            "claude",
-            "construct",
-            "reasoning",
             "tasks",
-            "constructs",
-            "image-text-to-text",
-            "harness-adapter"
+            "reasoning",
+            "construct",
+            "only",
+            "execution",
+            "claude",
+            "conversational",
+            "task"
           ],
           "nearest": [
             {
               "topic_id": "ai-coding",
-              "cosine": 0.3767
+              "cosine": 0.3349
             },
             {
               "topic_id": "ai-evaluation",
-              "cosine": 0.3052
+              "cosine": 0.2948
             },
             {
               "topic_id": "vla",
-              "cosine": 0.1884
+              "cosine": 0.1811
             },
             {
               "topic_id": "physical-ai",
-              "cosine": 0.1587
+              "cosine": 0.1656
             }
           ],
           "clusters": [
@@ -15355,12 +15355,12 @@
               "size": 3
             },
             {
-              "label": "ling-3 flash-fin-gguf",
-              "size": 2
-            },
-            {
               "label": "image-text-to-text llama",
               "size": 6
+            },
+            {
+              "label": "safetensors decision-making",
+              "size": 2
             }
           ]
         },
@@ -15370,39 +15370,39 @@
           "terms": [
             {
               "term": "llms",
-              "weight": 0.0038
+              "weight": 0.0043
+            },
+            {
+              "term": "evaluating",
+              "weight": 0.0035
             },
             {
               "term": "evaluating llms",
               "weight": 0.0033
             },
             {
-              "term": "evaluating",
-              "weight": 0.003
-            },
-            {
               "term": "preference",
               "weight": 0.0026
             },
             {
-              "term": "clinical",
-              "weight": 0.0024
-            },
-            {
               "term": "rlhf",
-              "weight": 0.0023
-            },
-            {
-              "term": "judges",
               "weight": 0.0022
             },
             {
-              "term": "evaluate",
-              "weight": 0.0018
+              "term": "sampling",
+              "weight": 0.002
             },
             {
-              "term": "sampling",
+              "term": "benchmark",
               "weight": 0.0017
+            },
+            {
+              "term": "evaluate",
+              "weight": 0.0017
+            },
+            {
+              "term": "clinical",
+              "weight": 0.0016
             },
             {
               "term": "agents",
@@ -15414,35 +15414,35 @@
             },
             {
               "term": "evals",
-              "weight": 0.0015
+              "weight": 0.0016
             }
           ],
           "shared": [
             "llms",
             "evaluating",
             "preference",
-            "clinical",
-            "judges",
-            "evaluate",
             "sampling",
+            "benchmark",
+            "evaluate",
+            "clinical",
             "agents"
           ],
           "nearest": [
             {
               "topic_id": "ai-agents",
-              "cosine": 0.3052
+              "cosine": 0.2948
             },
             {
               "topic_id": "ai-coding",
-              "cosine": 0.2044
+              "cosine": 0.1902
             },
             {
               "topic_id": "vla",
-              "cosine": 0.1329
+              "cosine": 0.1307
             },
             {
               "topic_id": "physical-ai",
-              "cosine": 0.1237
+              "cosine": 0.1284
             }
           ],
           "clusters": [
@@ -15455,15 +15455,15 @@
               "size": 2
             },
             {
+              "label": "text-classification qwen3",
+              "size": 3
+            },
+            {
               "label": "gemma4 moe",
               "size": 3
             },
             {
               "label": "text-classification pytorch",
-              "size": 3
-            },
-            {
-              "label": "text-classification qwen3",
               "size": 2
             }
           ]
@@ -15474,79 +15474,79 @@
           "terms": [
             {
               "term": "robotics",
-              "weight": 0.0058
+              "weight": 0.006
             },
             {
               "term": "robot",
-              "weight": 0.0049
-            },
-            {
-              "term": "world",
-              "weight": 0.0024
+              "weight": 0.0051
             },
             {
               "term": "actions",
-              "weight": 0.0024
+              "weight": 0.0023
             },
             {
-              "term": "embodied",
+              "term": "world",
               "weight": 0.0022
-            },
-            {
-              "term": "task",
-              "weight": 0.0019
-            },
-            {
-              "term": "nvidia",
-              "weight": 0.0018
             },
             {
               "term": "robotic",
               "weight": 0.0018
             },
             {
+              "term": "task",
+              "weight": 0.0018
+            },
+            {
               "term": "robots",
-              "weight": 0.0017
+              "weight": 0.0018
             },
             {
               "term": "human",
-              "weight": 0.0017
+              "weight": 0.0016
+            },
+            {
+              "term": "embodied",
+              "weight": 0.0016
             },
             {
               "term": "systems",
               "weight": 0.0016
             },
             {
-              "term": "capabilities",
+              "term": "nvidia",
+              "weight": 0.0016
+            },
+            {
+              "term": "vla",
               "weight": 0.0016
             }
           ],
           "shared": [
             "robotics",
             "robot",
-            "world",
             "actions",
-            "embodied",
+            "world",
+            "robotic",
             "task",
-            "nvidia",
-            "robotic"
+            "robots",
+            "human"
           ],
           "nearest": [
             {
               "topic_id": "vla",
-              "cosine": 0.3245
+              "cosine": 0.3376
             },
             {
               "topic_id": "ai-coding",
-              "cosine": 0.179
+              "cosine": 0.1881
             },
             {
               "topic_id": "ai-agents",
-              "cosine": 0.1587
+              "cosine": 0.1656
             },
             {
               "topic_id": "ai-evaluation",
-              "cosine": 0.1237
+              "cosine": 0.1284
             }
           ],
           "clusters": [
@@ -15582,46 +15582,46 @@
             },
             {
               "term": "robot",
-              "weight": 0.0058
+              "weight": 0.006
             },
             {
               "term": "robotic",
-              "weight": 0.0043
-            },
-            {
-              "term": "policy",
-              "weight": 0.0042
+              "weight": 0.0047
             },
             {
               "term": "manipulation",
-              "weight": 0.0041
+              "weight": 0.0035
             },
             {
-              "term": "task",
-              "weight": 0.0028
+              "term": "policy",
+              "weight": 0.0033
             },
             {
               "term": "success",
-              "weight": 0.0027
+              "weight": 0.003
             },
             {
-              "term": "libero",
-              "weight": 0.0025
+              "term": "task",
+              "weight": 0.0026
             },
             {
-              "term": "pi0",
-              "weight": 0.0022
+              "term": "visual",
+              "weight": 0.0026
+            },
+            {
+              "term": "demonstrations",
+              "weight": 0.0024
+            },
+            {
+              "term": "tasks",
+              "weight": 0.0024
+            },
+            {
+              "term": "vlas",
+              "weight": 0.0023
             },
             {
               "term": "robotics vla",
-              "weight": 0.0022
-            },
-            {
-              "term": "training",
-              "weight": 0.0022
-            },
-            {
-              "term": "policies",
               "weight": 0.0022
             }
           ],
@@ -15629,28 +15629,28 @@
             "robotics",
             "robot",
             "robotic",
-            "policy",
             "manipulation",
-            "task",
+            "policy",
             "success",
-            "libero"
+            "task",
+            "visual"
           ],
           "nearest": [
             {
               "topic_id": "physical-ai",
-              "cosine": 0.3245
-            },
-            {
-              "topic_id": "ai-agents",
-              "cosine": 0.1884
+              "cosine": 0.3376
             },
             {
               "topic_id": "ai-coding",
-              "cosine": 0.1856
+              "cosine": 0.1972
+            },
+            {
+              "topic_id": "ai-agents",
+              "cosine": 0.1811
             },
             {
               "topic_id": "ai-evaluation",
-              "cosine": 0.1329
+              "cosine": 0.1307
             }
           ],
           "clusters": [
@@ -15682,85 +15682,85 @@
           "terms": [
             {
               "term": "agents",
-              "weight": 0.0067
+              "weight": 0.006
             },
             {
               "term": "coding assistant",
-              "weight": 0.0058
+              "weight": 0.0057
             },
             {
               "term": "assistant",
-              "weight": 0.0042
+              "weight": 0.005
             },
             {
               "term": "coding agents",
-              "weight": 0.0035
-            },
-            {
-              "term": "tasks",
-              "weight": 0.0027
+              "weight": 0.0045
             },
             {
               "term": "qwen2",
+              "weight": 0.003
+            },
+            {
+              "term": "video",
               "weight": 0.0023
             },
             {
-              "term": "codeqwen",
-              "weight": 0.0022
-            },
-            {
-              "term": "qwen-coder",
-              "weight": 0.0022
-            },
-            {
-              "term": "qwen qwen-coder",
-              "weight": 0.0022
+              "term": "tasks",
+              "weight": 0.0021
             },
             {
               "term": "conversational",
-              "weight": 0.0022
+              "weight": 0.0021
             },
             {
-              "term": "chat",
-              "weight": 0.0018
+              "term": "generation",
+              "weight": 0.0021
             },
             {
-              "term": "safetensors",
-              "weight": 0.0018
+              "term": "guard",
+              "weight": 0.002
+            },
+            {
+              "term": "codeqwen",
+              "weight": 0.002
+            },
+            {
+              "term": "qwen-coder",
+              "weight": 0.002
             }
           ],
           "shared": [
             "agents",
             "assistant",
             "coding agents",
-            "tasks",
             "qwen2",
+            "video",
+            "tasks",
             "conversational",
-            "chat",
-            "safetensors"
+            "generation"
           ],
           "nearest": [
             {
               "topic_id": "ai-agents",
-              "cosine": 0.3767
-            },
-            {
-              "topic_id": "ai-evaluation",
-              "cosine": 0.2044
+              "cosine": 0.3349
             },
             {
               "topic_id": "vla",
-              "cosine": 0.1856
+              "cosine": 0.1972
+            },
+            {
+              "topic_id": "ai-evaluation",
+              "cosine": 0.1902
             },
             {
               "topic_id": "physical-ai",
-              "cosine": 0.179
+              "cosine": 0.1881
             }
           ],
           "clusters": [
             {
               "label": "qwen2 codeqwen",
-              "size": 13
+              "size": 12
             },
             {
               "label": "image-text-to-text gsq",

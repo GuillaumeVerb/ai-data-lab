@@ -933,23 +933,23 @@
     },
     {
       "topic_id": "ai-coding",
-      "observed_at": "2026-12-16T01:47:49.576419+00:00",
+      "observed_at": "2026-12-16T16:33:30.620226+00:00",
       "source_id": "huggingface",
       "pipeline_version": "signallab.huggingface.v1",
       "query": "tag:code",
       "metrics": {
         "sample_size": 30,
-        "total_count": 43642,
-        "downloads_sum": 15350573,
-        "downloads_max": 1716501,
-        "downloads_median": 380563.5,
-        "likes_sum": 14990,
+        "total_count": 43666,
+        "downloads_sum": 15485612,
+        "downloads_max": 1825815,
+        "downloads_median": 395550.5,
+        "likes_sum": 15285,
         "likes_max": 2337,
-        "likes_median": 204.5,
+        "likes_median": 213.5,
         "created_last_7d": 0,
-        "created_last_30d": 2,
-        "updated_last_7d": 0,
-        "unique_authors": 12
+        "created_last_30d": 3,
+        "updated_last_7d": 1,
+        "unique_authors": 13
       },
       "sample_urls": [
         "https://huggingface.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF",

@@ -730,26 +730,26 @@
     },
     {
       "topic_id": "ai-coding",
-      "observed_at": "2026-12-16T01:47:40.794481+00:00",
+      "observed_at": "2026-12-16T16:33:22.349557+00:00",
       "source_id": "arxiv",
       "pipeline_version": "signallab.arxiv.v1",
       "query": "all:\"coding agent\" OR all:\"code agent\"",
       "metrics": {
         "sample_size": 30,
-        "total_count": 2302,
+        "total_count": 2311,
         "published_last_7d": 30,
         "published_last_30d": 30,
         "unique_authors": 196
       },
       "sample_urls": [
-        "https://arxiv.org/abs/2612.22951v1",
-        "https://arxiv.org/abs/2612.22849v1",
-        "https://arxiv.org/abs/2612.22773v1",
-        "https://arxiv.org/abs/2612.22765v1",
-        "https://arxiv.org/abs/2612.22663v1",
-        "https://arxiv.org/abs/2612.22614v1",
-        "https://arxiv.org/abs/2612.22564v1",
-        "https://arxiv.org/abs/2612.22551v1"
+        "https://arxiv.org/abs/2612.24939v1",
+        "https://arxiv.org/abs/2612.24569v1",
+        "https://arxiv.org/abs/2612.24279v1",
+        "https://arxiv.org/abs/2612.23943v1",
+        "https://arxiv.org/abs/2612.23942v1",
+        "https://arxiv.org/abs/2612.23840v1",
+        "https://arxiv.org/abs/2612.23532v1",
+        "https://arxiv.org/abs/2612.23300v1"
       ],
       "assumptions": "Sample = up to 30 most recently submitted arXiv hits for the query. published_last_7d saturates at 30. total_count is arXiv's match estimate. Not a trend score."
     }

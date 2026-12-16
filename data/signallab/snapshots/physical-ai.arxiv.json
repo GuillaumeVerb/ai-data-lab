@@ -730,26 +730,26 @@
     },
     {
       "topic_id": "physical-ai",
-      "observed_at": "2026-12-16T01:47:33.155140+00:00",
+      "observed_at": "2026-12-16T16:33:14.962668+00:00",
       "source_id": "arxiv",
       "pipeline_version": "signallab.arxiv.v1",
       "query": "all:\"physical AI\" OR all:\"physical intelligence\"",
       "metrics": {
         "sample_size": 30,
-        "total_count": 389,
-        "published_last_7d": 12,
+        "total_count": 391,
+        "published_last_7d": 11,
         "published_last_30d": 30,
-        "unique_authors": 287
+        "unique_authors": 264
       },
       "sample_urls": [
+        "https://arxiv.org/abs/2612.24951v1",
+        "https://arxiv.org/abs/2612.24279v1",
         "https://arxiv.org/abs/2612.21166v1",
         "https://arxiv.org/abs/2612.20041v1",
         "https://arxiv.org/abs/2612.19468v1",
         "https://arxiv.org/abs/2612.19325v1",
         "https://arxiv.org/abs/2612.18550v1",
-        "https://arxiv.org/abs/2612.17230v1",
-        "https://arxiv.org/abs/2612.16633v1",
-        "https://arxiv.org/abs/2612.16566v1"
+        "https://arxiv.org/abs/2612.17230v1"
       ],
       "assumptions": "Sample = up to 30 most recently submitted arXiv hits for the query. published_last_7d saturates at 30. total_count is arXiv's match estimate. Not a trend score."
     }

@@ -933,23 +933,23 @@
     },
     {
       "topic_id": "vla",
-      "observed_at": "2026-12-16T01:47:48.640899+00:00",
+      "observed_at": "2026-12-16T16:33:29.713492+00:00",
       "source_id": "huggingface",
       "pipeline_version": "signallab.huggingface.v1",
       "query": "tag:vla",
       "metrics": {
         "sample_size": 30,
-        "total_count": 3766,
-        "downloads_sum": 105087,
-        "downloads_max": 60928,
-        "downloads_median": 917.0,
-        "likes_sum": 1014,
-        "likes_max": 494,
+        "total_count": 3762,
+        "downloads_sum": 103566,
+        "downloads_max": 58253,
+        "downloads_median": 902.0,
+        "likes_sum": 1057,
+        "likes_max": 537,
         "likes_median": 3.0,
         "created_last_7d": 1,
         "created_last_30d": 1,
         "updated_last_7d": 1,
-        "unique_authors": 17
+        "unique_authors": 16
       },
       "sample_urls": [
         "https://huggingface.co/openvla/openvla-7b",
@@ -957,9 +957,9 @@
         "https://huggingface.co/openvla/openvla-7b-finetuned-libero-spatial",
         "https://huggingface.co/2toINF/X-VLA-Pt",
         "https://huggingface.co/open-gigaai/GigaBrain-0.7-3.5B-Base",
+        "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
         "https://huggingface.co/openvla/openvla-7b-finetuned-libero-10",
-        "https://huggingface.co/GEAR-Dreams/DreamZero-DROID",
-        "https://huggingface.co/openvla/openvla-7b-finetuned-libero-goal"
+        "https://huggingface.co/GEAR-Dreams/DreamZero-DROID"
       ],
       "assumptions": "Sample = up to 30 Hugging Face models with this Hub tag, sorted by downloads. total_count is Hub's full-text estimate for the same string, not a tag census. downloads_max vs downloads_median shows a popular (often GGUF) re-upload. Not a trend score."
     }

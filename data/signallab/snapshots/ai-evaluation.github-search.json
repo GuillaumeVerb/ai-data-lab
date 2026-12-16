@@ -846,17 +846,17 @@
     },
     {
       "topic_id": "ai-evaluation",
-      "observed_at": "2026-12-16T01:47:18.626112+00:00",
+      "observed_at": "2026-12-16T16:32:59.704543+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
       "query": "topic:llm-evaluation",
       "metrics": {
         "sample_size": 30,
-        "total_count": 14321,
-        "stars_sum": 303653,
-        "stars_max": 47490,
-        "stars_median": 5744.5,
-        "forks_sum": 35929,
+        "total_count": 14454,
+        "stars_sum": 303902,
+        "stars_max": 47485,
+        "stars_median": 5746.0,
+        "forks_sum": 35987,
         "created_last_7d": 0,
         "created_last_30d": 0,
         "pushed_last_7d": 26

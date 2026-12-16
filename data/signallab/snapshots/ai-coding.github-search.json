@@ -846,17 +846,17 @@
     },
     {
       "topic_id": "ai-coding",
-      "observed_at": "2026-12-16T01:47:25.250109+00:00",
+      "observed_at": "2026-12-16T16:33:06.908001+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
       "query": "topic:coding-agent",
       "metrics": {
         "sample_size": 30,
-        "total_count": 10614,
-        "stars_sum": 606196,
-        "stars_max": 69078,
-        "stars_median": 9338.0,
-        "forks_sum": 63120,
+        "total_count": 10662,
+        "stars_sum": 609035,
+        "stars_max": 69087,
+        "stars_median": 9445.0,
+        "forks_sum": 63260,
         "created_last_7d": 0,
         "created_last_30d": 2,
         "pushed_last_7d": 25
