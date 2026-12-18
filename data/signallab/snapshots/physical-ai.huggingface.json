@@ -5,38 +5,6 @@
   "observations": [
     {
       "topic_id": "physical-ai",
-      "observed_at": "2026-11-16T14:26:52.374165+00:00",
-      "source_id": "huggingface",
-      "pipeline_version": "signallab.huggingface.v1",
-      "query": "tag:physical-ai",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 126,
-        "downloads_sum": 26482,
-        "downloads_max": 10682,
-        "downloads_median": 208.0,
-        "likes_sum": 219,
-        "likes_max": 51,
-        "likes_median": 1.0,
-        "created_last_7d": 1,
-        "created_last_30d": 11,
-        "updated_last_7d": 3,
-        "unique_authors": 15
-      },
-      "sample_urls": [
-        "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO",
-        "https://huggingface.co/nvidia/Cosmos-H-Surgical",
-        "https://huggingface.co/apolo13x/Cosmos-Reason2-2B-GGUF",
-        "https://huggingface.co/nvidia/Cosmos-Embed1-448p-anomaly-detection",
-        "https://huggingface.co/hwihwalab/microduck-3d-bipedal-teleop",
-        "https://huggingface.co/frankmorales2020/nemotron-3.5-bolt-e4b-topo-governed-fineweb-gguf",
-        "https://huggingface.co/BrinqAI/functiongemma-270m-physical-ai",
-        "https://huggingface.co/apolo13x/Cosmos-Reason2-8B-GGUF"
-      ],
-      "assumptions": "Sample = up to 30 Hugging Face models with this Hub tag, sorted by downloads. total_count is Hub's full-text estimate for the same string, not a tag census. downloads_max vs downloads_median shows a popular (often GGUF) re-upload. Not a trend score."
-    },
-    {
-      "topic_id": "physical-ai",
       "observed_at": "2026-11-17T15:18:45.083934+00:00",
       "source_id": "huggingface",
       "pipeline_version": "signallab.huggingface.v1",
@@ -957,6 +925,38 @@
         "https://huggingface.co/Hob-forge/Cosmos3-Nano-GGUF",
         "https://huggingface.co/nvidia/InternVideo2-CLIP-anomaly-detection",
         "https://huggingface.co/apolo13x/Cosmos-Reason2-8B-GGUF",
+        "https://huggingface.co/Hob-forge/Cosmos-Reason2-32B-GGUF",
+        "https://huggingface.co/nvidia/Cosmos-Embed1-448p-anomaly-detection",
+        "https://huggingface.co/vedantjadhav701/pomegranate-dual-brain-ai"
+      ],
+      "assumptions": "Sample = up to 30 Hugging Face models with this Hub tag, sorted by downloads. total_count is Hub's full-text estimate for the same string, not a tag census. downloads_max vs downloads_median shows a popular (often GGUF) re-upload. Not a trend score."
+    },
+    {
+      "topic_id": "physical-ai",
+      "observed_at": "2026-12-18T11:50:47.855126+00:00",
+      "source_id": "huggingface",
+      "pipeline_version": "signallab.huggingface.v1",
+      "query": "tag:physical-ai",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 157,
+        "downloads_sum": 17255,
+        "downloads_max": 4204,
+        "downloads_median": 203.0,
+        "likes_sum": 203,
+        "likes_max": 48,
+        "likes_median": 1.0,
+        "created_last_7d": 1,
+        "created_last_30d": 5,
+        "updated_last_7d": 2,
+        "unique_authors": 18
+      },
+      "sample_urls": [
+        "https://huggingface.co/apolo13x/Cosmos-Reason2-2B-GGUF",
+        "https://huggingface.co/nvidia/Cosmos-H-Surgical",
+        "https://huggingface.co/Hob-forge/Cosmos3-Nano-GGUF",
+        "https://huggingface.co/apolo13x/Cosmos-Reason2-8B-GGUF",
+        "https://huggingface.co/nvidia/InternVideo2-CLIP-anomaly-detection",
         "https://huggingface.co/Hob-forge/Cosmos-Reason2-32B-GGUF",
         "https://huggingface.co/nvidia/Cosmos-Embed1-448p-anomaly-detection",
         "https://huggingface.co/vedantjadhav701/pomegranate-dual-brain-ai"
