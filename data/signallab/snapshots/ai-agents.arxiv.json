@@ -5,31 +5,6 @@
   "observations": [
     {
       "topic_id": "ai-agents",
-      "observed_at": "2026-11-16T14:26:16.298115+00:00",
-      "source_id": "arxiv",
-      "pipeline_version": "signallab.arxiv.v1",
-      "query": "all:\"llm agent\" OR all:\"language agent\"",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 6402,
-        "published_last_7d": 30,
-        "published_last_30d": 30,
-        "unique_authors": 173
-      },
-      "sample_urls": [
-        "https://arxiv.org/abs/2611.18514v1",
-        "https://arxiv.org/abs/2611.18471v1",
-        "https://arxiv.org/abs/2611.18315v1",
-        "https://arxiv.org/abs/2611.18140v1",
-        "https://arxiv.org/abs/2611.18133v1",
-        "https://arxiv.org/abs/2611.18114v1",
-        "https://arxiv.org/abs/2611.17933v1",
-        "https://arxiv.org/abs/2611.17931v1"
-      ],
-      "assumptions": "Sample = up to 30 most recently submitted arXiv hits for the query. published_last_7d saturates at 30. total_count is arXiv's match estimate. Not a trend score."
-    },
-    {
-      "topic_id": "ai-agents",
       "observed_at": "2026-11-17T15:18:22.366778+00:00",
       "source_id": "arxiv",
       "pipeline_version": "signallab.arxiv.v1",
@@ -731,6 +706,31 @@
     {
       "topic_id": "ai-agents",
       "observed_at": "2026-12-18T11:50:26.152345+00:00",
+      "source_id": "arxiv",
+      "pipeline_version": "signallab.arxiv.v1",
+      "query": "all:\"llm agent\" OR all:\"language agent\"",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 7158,
+        "published_last_7d": 30,
+        "published_last_30d": 30,
+        "unique_authors": 173
+      },
+      "sample_urls": [
+        "https://arxiv.org/abs/2612.29390v1",
+        "https://arxiv.org/abs/2612.29384v1",
+        "https://arxiv.org/abs/2612.29325v1",
+        "https://arxiv.org/abs/2612.29183v1",
+        "https://arxiv.org/abs/2612.29115v1",
+        "https://arxiv.org/abs/2612.29081v1",
+        "https://arxiv.org/abs/2612.29028v1",
+        "https://arxiv.org/abs/2612.28783v1"
+      ],
+      "assumptions": "Sample = up to 30 most recently submitted arXiv hits for the query. published_last_7d saturates at 30. total_count is arXiv's match estimate. Not a trend score."
+    },
+    {
+      "topic_id": "ai-agents",
+      "observed_at": "2026-12-19T11:18:18.058458+00:00",
       "source_id": "arxiv",
       "pipeline_version": "signallab.arxiv.v1",
       "query": "all:\"llm agent\" OR all:\"language agent\"",

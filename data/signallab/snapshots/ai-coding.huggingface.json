@@ -5,38 +5,6 @@
   "observations": [
     {
       "topic_id": "ai-coding",
-      "observed_at": "2026-11-17T15:18:46.897269+00:00",
-      "source_id": "huggingface",
-      "pipeline_version": "signallab.huggingface.v1",
-      "query": "tag:code",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 42420,
-        "downloads_sum": 16071273,
-        "downloads_max": 1687387,
-        "downloads_median": 396413.0,
-        "likes_sum": 15279,
-        "likes_max": 2214,
-        "likes_median": 200.5,
-        "created_last_7d": 0,
-        "created_last_30d": 4,
-        "updated_last_7d": 0,
-        "unique_authors": 11
-      },
-      "sample_urls": [
-        "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct",
-        "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct",
-        "https://huggingface.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF",
-        "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct-AWQ",
-        "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-Coder-GGUF",
-        "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
-        "https://huggingface.co/InternScience/Sage-A1.5-Q4_K_M-GGUF",
-        "https://huggingface.co/bigscience/bloomz-560m"
-      ],
-      "assumptions": "Sample = up to 30 Hugging Face models with this Hub tag, sorted by downloads. total_count is Hub's full-text estimate for the same string, not a tag census. downloads_max vs downloads_median shows a popular (often GGUF) re-upload. Not a trend score."
-    },
-    {
-      "topic_id": "ai-coding",
       "observed_at": "2026-11-18T14:54:48.560370+00:00",
       "source_id": "huggingface",
       "pipeline_version": "signallab.huggingface.v1",
@@ -944,6 +912,38 @@
         "downloads_max": 2033624,
         "downloads_median": 394221.0,
         "likes_sum": 15317,
+        "likes_max": 2338,
+        "likes_median": 214.5,
+        "created_last_7d": 1,
+        "created_last_30d": 4,
+        "updated_last_7d": 2,
+        "unique_authors": 14
+      },
+      "sample_urls": [
+        "https://huggingface.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF",
+        "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct",
+        "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-Coder-GGUF",
+        "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct",
+        "https://huggingface.co/bigscience/bloomz-560m",
+        "https://huggingface.co/InternScience/Sage-A1.5-Q8_0-GGUF",
+        "https://huggingface.co/InternScience/Sage-A1.5-Q4_K_M-GGUF",
+        "https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder"
+      ],
+      "assumptions": "Sample = up to 30 Hugging Face models with this Hub tag, sorted by downloads. total_count is Hub's full-text estimate for the same string, not a tag census. downloads_max vs downloads_median shows a popular (often GGUF) re-upload. Not a trend score."
+    },
+    {
+      "topic_id": "ai-coding",
+      "observed_at": "2026-12-19T11:18:44.389245+00:00",
+      "source_id": "huggingface",
+      "pipeline_version": "signallab.huggingface.v1",
+      "query": "tag:code",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 43814,
+        "downloads_sum": 16271547,
+        "downloads_max": 2134275,
+        "downloads_median": 382683.5,
+        "likes_sum": 15359,
         "likes_max": 2338,
         "likes_median": 214.5,
         "created_last_7d": 1,
