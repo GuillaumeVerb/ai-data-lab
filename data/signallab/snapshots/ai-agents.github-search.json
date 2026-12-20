@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "ai-agents",
-      "observed_at": "2026-11-18T14:54:08.502133+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:llm-agents",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 9479,
-        "stars_sum": 278028,
-        "stars_max": 50178,
-        "stars_median": 3827.0,
-        "forks_sum": 32547,
-        "created_last_7d": 0,
-        "created_last_30d": 0,
-        "pushed_last_7d": 14
-      },
-      "sample_urls": [
-        "https://github.com/HKUDS/nanobot",
-        "https://github.com/chatanywhere/GPT_API_free",
-        "https://github.com/OthmanAdi/planning-with-files",
-        "https://github.com/Fosowl/agenticSeek",
-        "https://github.com/aiming-lab/AutoResearchClaw",
-        "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
-        "https://github.com/tigerless-labs/autoharness",
-        "https://github.com/WenyuChiou/awesome-agentic-ai-zh"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "ai-agents",
       "observed_at": "2026-11-19T14:59:28.153028+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -860,6 +831,35 @@
         "created_last_7d": 0,
         "created_last_30d": 0,
         "pushed_last_7d": 17
+      },
+      "sample_urls": [
+        "https://github.com/HKUDS/nanobot",
+        "https://github.com/chatanywhere/GPT_API_free",
+        "https://github.com/OthmanAdi/planning-with-files",
+        "https://github.com/Fosowl/agenticSeek",
+        "https://github.com/microsoft/SkillOpt",
+        "https://github.com/aiming-lab/AutoResearchClaw",
+        "https://github.com/microsoft/FreeHand",
+        "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "ai-agents",
+      "observed_at": "2026-12-20T11:26:49.837035+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:llm-agents",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 11837,
+        "stars_sum": 316668,
+        "stars_max": 50883,
+        "stars_median": 4814.5,
+        "forks_sum": 36322,
+        "created_last_7d": 0,
+        "created_last_30d": 0,
+        "pushed_last_7d": 18
       },
       "sample_urls": [
         "https://github.com/HKUDS/nanobot",

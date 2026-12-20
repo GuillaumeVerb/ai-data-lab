@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "ai-evaluation",
-      "observed_at": "2026-11-18T14:54:10.987746+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:llm-evaluation",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 10764,
-        "stars_sum": 292846,
-        "stars_max": 46524,
-        "stars_median": 5695.5,
-        "forks_sum": 32802,
-        "created_last_7d": 0,
-        "created_last_30d": 0,
-        "pushed_last_7d": 19
-      },
-      "sample_urls": [
-        "https://github.com/ifixai-ai/iFixAi",
-        "https://github.com/langfuse/langfuse",
-        "https://github.com/mlflow/mlflow",
-        "https://github.com/promptfoo/promptfoo",
-        "https://github.com/comet-ml/opik",
-        "https://github.com/confident-ai/deepeval",
-        "https://github.com/Arize-ai/phoenix",
-        "https://github.com/NVIDIA/garak"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "ai-evaluation",
       "observed_at": "2026-11-19T14:59:30.478035+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -857,6 +828,35 @@
         "stars_max": 47473,
         "stars_median": 5747.5,
         "forks_sum": 36074,
+        "created_last_7d": 0,
+        "created_last_30d": 1,
+        "pushed_last_7d": 25
+      },
+      "sample_urls": [
+        "https://github.com/ifixai-ai/iFixAi",
+        "https://github.com/langfuse/langfuse",
+        "https://github.com/mlflow/mlflow",
+        "https://github.com/promptfoo/promptfoo",
+        "https://github.com/comet-ml/opik",
+        "https://github.com/confident-ai/deepeval",
+        "https://github.com/Arize-ai/phoenix",
+        "https://github.com/NVIDIA/garak"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "ai-evaluation",
+      "observed_at": "2026-12-20T11:26:52.257250+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:llm-evaluation",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 15064,
+        "stars_sum": 310688,
+        "stars_max": 47458,
+        "stars_median": 6020.5,
+        "forks_sum": 36574,
         "created_last_7d": 0,
         "created_last_30d": 1,
         "pushed_last_7d": 25
