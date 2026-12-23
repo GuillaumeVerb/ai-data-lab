@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "ai-coding",
-      "observed_at": "2026-11-21T13:58:16.490408+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:coding-agent",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 8843,
-        "stars_sum": 524069,
-        "stars_max": 68926,
-        "stars_median": 7971.5,
-        "forks_sum": 56436,
-        "created_last_7d": 0,
-        "created_last_30d": 1,
-        "pushed_last_7d": 23
-      },
-      "sample_urls": [
-        "https://github.com/openinterpreter/openinterpreter",
-        "https://github.com/bojieli/ai-agent-book",
-        "https://github.com/hesreallyhim/awesome-claude-code",
-        "https://github.com/codewhale-hq/Codewhale",
-        "https://github.com/esengine/DeepSeek-Reasonix",
-        "https://github.com/QwenLM/qwen-code",
-        "https://github.com/ccch1mneyyy/dsh-Go",
-        "https://github.com/OthmanAdi/planning-with-files"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "ai-coding",
       "observed_at": "2026-11-22T13:52:07.504478+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -870,6 +841,35 @@
         "https://github.com/esengine/DeepSeek-Reasonix",
         "https://github.com/QwenLM/qwen-code",
         "https://github.com/OthmanAdi/planning-with-files"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "ai-coding",
+      "observed_at": "2026-12-23T12:56:32.958631+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:coding-agent",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 11182,
+        "stars_sum": 560066,
+        "stars_max": 69120,
+        "stars_median": 9184.0,
+        "forks_sum": 62323,
+        "created_last_7d": 0,
+        "created_last_30d": 0,
+        "pushed_last_7d": 26
+      },
+      "sample_urls": [
+        "https://github.com/openinterpreter/openinterpreter",
+        "https://github.com/bojieli/ai-agent-book",
+        "https://github.com/hesreallyhim/awesome-claude-code",
+        "https://github.com/codewhale-hq/Codewhale",
+        "https://github.com/esengine/DeepSeek-Reasonix",
+        "https://github.com/QwenLM/qwen-code",
+        "https://github.com/OthmanAdi/planning-with-files",
+        "https://github.com/nocobase/nocobase"
       ],
       "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
     }
