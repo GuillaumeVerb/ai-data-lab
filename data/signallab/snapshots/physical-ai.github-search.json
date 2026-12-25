@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "physical-ai",
-      "observed_at": "2026-11-23T16:59:18.217560+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:physical-ai",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 839,
-        "stars_sum": 61286,
-        "stars_max": 30299,
-        "stars_median": 528.0,
-        "forks_sum": 8213,
-        "created_last_7d": 0,
-        "created_last_30d": 0,
-        "pushed_last_7d": 18
-      },
-      "sample_urls": [
-        "https://github.com/harvard-edge/cs249r_book",
-        "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
-        "https://github.com/NVIDIA/skills",
-        "https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm",
-        "https://github.com/NVlabs/alpamayo",
-        "https://github.com/copper-project/copper-rs",
-        "https://github.com/Edgenesis/shifu",
-        "https://github.com/PetoiCamp/OpenCat-Old"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "physical-ai",
       "observed_at": "2026-11-24T16:47:59.385176+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -870,6 +841,35 @@
         "https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm",
         "https://github.com/NVlabs/alpamayo",
         "https://github.com/copper-project/copper-rs"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "physical-ai",
+      "observed_at": "2026-12-25T12:53:59.179784+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:physical-ai",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 1075,
+        "stars_sum": 116224,
+        "stars_max": 36837,
+        "stars_median": 745.0,
+        "forks_sum": 15268,
+        "created_last_7d": 0,
+        "created_last_30d": 0,
+        "pushed_last_7d": 17
+      },
+      "sample_urls": [
+        "https://github.com/babysor/UniversalThroat",
+        "https://github.com/harvard-edge/cs249r_book",
+        "https://github.com/rerun-io/rerun",
+        "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
+        "https://github.com/dimensionalOS/dimos",
+        "https://github.com/NVIDIA/skills",
+        "https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm",
+        "https://github.com/NVlabs/alpamayo"
       ],
       "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
     }

@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "ai-agents",
-      "observed_at": "2026-11-23T16:59:13.160727+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:llm-agents",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 9800,
-        "stars_sum": 279743,
-        "stars_max": 50287,
-        "stars_median": 3840.0,
-        "forks_sum": 33079,
-        "created_last_7d": 0,
-        "created_last_30d": 0,
-        "pushed_last_7d": 15
-      },
-      "sample_urls": [
-        "https://github.com/HKUDS/nanobot",
-        "https://github.com/chatanywhere/GPT_API_free",
-        "https://github.com/OthmanAdi/planning-with-files",
-        "https://github.com/Fosowl/agenticSeek",
-        "https://github.com/aiming-lab/AutoResearchClaw",
-        "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
-        "https://github.com/tigerless-labs/autoharness",
-        "https://github.com/WenyuChiou/awesome-agentic-ai-zh"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "ai-agents",
       "observed_at": "2026-11-24T16:47:53.487040+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -857,6 +828,35 @@
         "stars_max": 50970,
         "stars_median": 4852.5,
         "forks_sum": 36584,
+        "created_last_7d": 0,
+        "created_last_30d": 0,
+        "pushed_last_7d": 17
+      },
+      "sample_urls": [
+        "https://github.com/HKUDS/nanobot",
+        "https://github.com/chatanywhere/GPT_API_free",
+        "https://github.com/OthmanAdi/planning-with-files",
+        "https://github.com/Fosowl/agenticSeek",
+        "https://github.com/microsoft/SkillOpt",
+        "https://github.com/aiming-lab/AutoResearchClaw",
+        "https://github.com/microsoft/FreeHand",
+        "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "ai-agents",
+      "observed_at": "2026-12-25T12:53:54.824028+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:llm-agents",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 12250,
+        "stars_sum": 318366,
+        "stars_max": 50993,
+        "stars_median": 4861.0,
+        "forks_sum": 36640,
         "created_last_7d": 0,
         "created_last_30d": 0,
         "pushed_last_7d": 17
