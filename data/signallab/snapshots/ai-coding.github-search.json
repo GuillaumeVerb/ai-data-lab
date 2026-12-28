@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "ai-coding",
-      "observed_at": "2026-11-26T16:08:10.625970+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:coding-agent",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 9124,
-        "stars_sum": 553817,
-        "stars_max": 68974,
-        "stars_median": 8277.5,
-        "forks_sum": 59711,
-        "created_last_7d": 0,
-        "created_last_30d": 0,
-        "pushed_last_7d": 25
-      },
-      "sample_urls": [
-        "https://github.com/openinterpreter/openinterpreter",
-        "https://github.com/bojieli/ai-agent-book",
-        "https://github.com/hesreallyhim/awesome-claude-code",
-        "https://github.com/codewhale-hq/Codewhale",
-        "https://github.com/esengine/DeepSeek-Reasonix",
-        "https://github.com/ccch1mneyyy/dsh-Go",
-        "https://github.com/QwenLM/qwen-code",
-        "https://github.com/OthmanAdi/planning-with-files"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "ai-coding",
       "observed_at": "2026-11-27T15:55:24.572052+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -860,6 +831,35 @@
         "created_last_7d": 0,
         "created_last_30d": 0,
         "pushed_last_7d": 24
+      },
+      "sample_urls": [
+        "https://github.com/ccch1mneyyy/dsh-Go",
+        "https://github.com/openinterpreter/openinterpreter",
+        "https://github.com/bojieli/ai-agent-book",
+        "https://github.com/hesreallyhim/awesome-claude-code",
+        "https://github.com/codewhale-hq/Codewhale",
+        "https://github.com/esengine/DeepSeek-Reasonix",
+        "https://github.com/QwenLM/qwen-code",
+        "https://github.com/OthmanAdi/planning-with-files"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "ai-coding",
+      "observed_at": "2026-12-28T15:16:28.557025+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:coding-agent",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 11702,
+        "stars_sum": 647514,
+        "stars_max": 83005,
+        "stars_median": 10226.0,
+        "forks_sum": 65752,
+        "created_last_7d": 0,
+        "created_last_30d": 0,
+        "pushed_last_7d": 25
       },
       "sample_urls": [
         "https://github.com/ccch1mneyyy/dsh-Go",
