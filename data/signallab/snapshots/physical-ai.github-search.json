@@ -5,35 +5,6 @@
   "observations": [
     {
       "topic_id": "physical-ai",
-      "observed_at": "2026-11-30T17:57:32.433559+00:00",
-      "source_id": "github-search",
-      "pipeline_version": "signallab.github.v1",
-      "query": "topic:physical-ai",
-      "metrics": {
-        "sample_size": 30,
-        "total_count": 876,
-        "stars_sum": 61602,
-        "stars_max": 30348,
-        "stars_median": 531.5,
-        "forks_sum": 8297,
-        "created_last_7d": 0,
-        "created_last_30d": 0,
-        "pushed_last_7d": 14
-      },
-      "sample_urls": [
-        "https://github.com/harvard-edge/cs249r_book",
-        "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
-        "https://github.com/NVIDIA/skills",
-        "https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm",
-        "https://github.com/NVlabs/alpamayo",
-        "https://github.com/copper-project/copper-rs",
-        "https://github.com/Edgenesis/shifu",
-        "https://github.com/PetoiCamp/OpenCat-Old"
-      ],
-      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
-    },
-    {
-      "topic_id": "physical-ai",
       "observed_at": "2026-12-02T00:50:07.489026+00:00",
       "source_id": "github-search",
       "pipeline_version": "signallab.github.v1",
@@ -863,6 +834,35 @@
       },
       "sample_urls": [
         "https://github.com/babysor/UniversalThroat",
+        "https://github.com/harvard-edge/cs249r_book",
+        "https://github.com/rerun-io/rerun",
+        "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
+        "https://github.com/dimensionalOS/dimos",
+        "https://github.com/NVIDIA/skills",
+        "https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm",
+        "https://github.com/NVlabs/alpamayo"
+      ],
+      "assumptions": "Sample = up to 30 GitHub repos with this topic, sorted by stars. total_count is GitHub's estimate for that topic label, not a census. Not a trend score."
+    },
+    {
+      "topic_id": "physical-ai",
+      "observed_at": "2027-01-01T14:17:30.609278+00:00",
+      "source_id": "github-search",
+      "pipeline_version": "signallab.github.v1",
+      "query": "topic:physical-ai",
+      "metrics": {
+        "sample_size": 30,
+        "total_count": 1182,
+        "stars_sum": 116915,
+        "stars_max": 36850,
+        "stars_median": 760.5,
+        "forks_sum": 15414,
+        "created_last_7d": 0,
+        "created_last_30d": 0,
+        "pushed_last_7d": 18
+      },
+      "sample_urls": [
+        "https://github.com/babysor/UniThroat",
         "https://github.com/harvard-edge/cs249r_book",
         "https://github.com/rerun-io/rerun",
         "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
